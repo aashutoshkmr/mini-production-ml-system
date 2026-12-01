@@ -1,0 +1,22 @@
+{
+  "method": "sequential fresh Python process per batch, inclusive of startup and file I/O",
+  "records_per_batch": 629,
+  "attempts": 5,
+  "successful_runs": 5,
+  "failed_runs": 0,
+  "seconds_per_successful_run": [
+    3.653672899999947,
+    3.406409600000188,
+    3.314501900000323,
+    3.234935200001928,
+    3.2807523000010406
+  ],
+  "records_per_second": 186.20185741351872,
+  "median_seconds": 3.314501900000323,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "python": "3.13.17",
+    "sklearn": "1.8.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "logistic": {
+    "threshold": 0.07,
+    "pr_auc_ap": 0.7447817080368127,
+    "recall_at_precision_0_5_curve_diagnostic": 0.8282828282828283,
+    "precision": 0.3983402489626556,
+    "recall": 0.9696969696969697,
+    "f1_macro": 0.7017429193899782,
+    "confusion_matrix_tn_fp_fn_tp": [
+      385,
+      145,
+      3,
+      96
+    ],
+    "relative_business_cost": 160
+  },
+  "random_forest": {
+    "threshold": 0.44,
+    "pr_auc_ap": 0.8098803276855993,
+    "recall_at_precision_0_5_curve_diagnostic": 0.9696969696969697,
+    "precision": 0.6453900709219859,
+    "recall": 0.9191919191919192,
+    "f1_macro": 0.8506794368041912,
+    "confusion_matrix_tn_fp_fn_tp": [
+      480,
+      50,
+      8,
+      91
+    ],
+    "relative_business_cost": 90
+  }
+}

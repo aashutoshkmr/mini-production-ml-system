@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "features": [
+    "call_failure",
+    "subscription_length",
+    "seconds_of_use",
+    "frequency_of_use",
+    "frequency_of_sms",
+    "distinct_called_numbers",
+    "complains",
+    "charge_amount",
+    "age_group",
+    "tariff_plan"
+  ],
+  "costs": {
+    "fp": 1,
+    "fn": 5
+  },
+  "source_sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1",
+  "audit": {
+    "rows": 3150,
+    "raw_columns": [
+      "call_failure",
+      "complains",
+      "subscription_length",
+      "charge_amount",
+      "seconds_of_use",
+      "frequency_of_use",
+      "frequency_of_sms",
+      "distinct_called_numbers",
+      "age_group",
+      "tariff_plan",
+      "status",
+      "age",
+      "customer_value",
+      "churn"
+    ],
+    "missing_by_feature": {
+      "call_failure": 0,
+      "subscription_length": 0,
+      "seconds_of_use": 0,
+      "frequency_of_use": 0,
+      "frequency_of_sms": 0,
+      "distinct_called_numbers": 0,
+      "complains": 0,
+      "charge_amount": 0,
+      "age_group": 0,
+      "tariff_plan": 0
+    },
+    "identical_feature_rows_beyond_first": 324,
+    "partitions": {
+      "train": {
+        "rows": 1894,
+        "positive": 299,
+        "positive_rate": 0.15786694825765576
+      },
+      "validation": {
+        "rows": 627,
+        "positive": 97,
+        "positive_rate": 0.1547049441786284
+      },
+      "test": {
+        "rows": 629,
+        "positive": 99,
+        "positive_rate": 0.1573926868044515
+      }
+    }
+  },
+  "models": {
+    "logistic": {
+      "threshold": 0.07,
+      "validation_cost": 213
+    },
+    "random_forest": {
+      "threshold": 0.44,
+      "validation_cost": 100
+    }
+  },
+  "selected": "random_forest"
+}
